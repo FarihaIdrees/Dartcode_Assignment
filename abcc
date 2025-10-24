@@ -1,0 +1,73 @@
+void main() {
+  // QUESTION1
+  int marks = 50;
+  double attendance = 80;
+  if (marks > 40 && attendance > 75) {
+    print("pass");
+  } else {
+    print("fail");
+  }
+
+  // QUESTION2
+  int a = 40;
+  int b = 60;
+  if (a < 50 && a < b) {
+    print("both conditions are true");
+  } else {
+    print("both conditions are not true");
+  }
+  if (a < 50 || a < b) {
+    print("atleast one condition is true");
+  } else {
+    print("no condition is true");
+  }
+
+  // QUESTION3
+  String name = "Robert";
+  print(name);
+  // marks in three sub
+  int sub1 = 78;
+  int sub2 = 45;
+  int sub3 = 62;
+
+  int totalsub = sub1 + sub2 + sub3;
+  int totalmarks = 300;
+  double per = (totalsub / 300) * 100;
+  print(totalsub);
+  print(totalmarks);
+  print(per);
+
+  // QUESTION4
+  int mark = 80;
+  print(mark);
+  if (marks >= 90) {
+    print("Grade : A+");
+  } else if (marks >= 80) {
+    print("Grade: A");
+  } else if (marks >= 70) {
+    print("Grade: B");
+  } else if (marks >= 60) {
+    print("Grade: C");
+  } else if (marks >= 50) {
+    print("Grade: D");
+  } else {
+    print("Grade: F Fail");
+  }
+  // QUESTION5
+
+  // marks for subject
+  int subs1 = 70;
+  int subs2 = 80;
+  int subs3 = 85;
+  int subs4 = 75;
+  int totalsubmarks = subs1 + subs2 + subs3 + subs4;
+  // calculate total percentage
+  double per1 = (totalsubmarks / 400) * 100;
+  // print marksheet
+  print("Fariha");
+  print("Subject1 : 70");
+  print("Subject2 : 80");
+  print("Subject3 : 85");
+  print("Subjec41 : 75");
+  print("Percentage : 77.5");
+}
